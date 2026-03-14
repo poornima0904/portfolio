@@ -1,0 +1,93 @@
+/* Reset and base styles */
+* {
+    box-sizing: border-box; /* Includes padding/border in width calculations */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif; /* Clean modern font */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Gradient background */
+    min-height: 100vh; /* Full screen height */
+    padding: 20px;
+    color: #333;
+}
+
+/* Center and limit quiz width */
+#quizContainer {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    background: rgba(255,255,255,0.95); /* Glass effect */
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Question styling */
+.question {
+    font-weight: 600;
+    font-size: 1.3em;
+    margin: 25px 0 15px;
+    color: #444;
+}
+
+/* Answer options */
+.answers label {
+    display: block;
+    margin: 12px 0;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background 0.3s; /* Smooth hover */
+}
+
+.answers label:hover {
+    background: #f0f8ff;
+}
+
+/* Button styling */
+#submitButton {
+    background: linear-gradient(135deg, #4CAF50, #45a049);
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: 600;
+    display: block;
+    margin: 0 auto 20px;
+    transition: transform 0.2s;
+}
+
+#submitButton:hover {
+    transform: scale(1.05);
+}
+
+/* Results styling */
+#resultsContainer {
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVE MEDIA QUERIES */
+/* Tablet: Adjust font sizes and spacing */
+@media screen and (max-width: 992px) {
+    .question { font-size: 1.2em; }
+    #quizContainer { padding: 20px; margin-bottom: 15px; }
+}
+
+/* Mobile: Stack fully, simplify */
+@media screen and (max-width: 600px) {
+    body { padding: 10px; }
+    #quizContainer { padding: 15px; border-radius: 10px; }
+    .question { font-size: 1.1em; }
+    .answers label { font-size: 1em; padding: 8px; }
+    #submitButton { padding: 12px 25px; font-size: 1.1em; }
+}
+
